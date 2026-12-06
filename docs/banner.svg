@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title">
+<title id="title">Syr Chess AI, a local analysis studio</title>
+<defs><linearGradient id="ink"><stop stop-color="#101a2a"/><stop offset="1" stop-color="#133d35"/></linearGradient><pattern id="board" width="88" height="88" patternUnits="userSpaceOnUse"><path d="M0 0h44v44H0zM44 44h44v44H44z" fill="#98d0b5" opacity=".16"/></pattern></defs>
+<rect width="1280" height="420" rx="25" fill="url(#ink)"/><rect x="24" y="24" width="1232" height="372" rx="16" fill="none" stroke="#528979"/>
+<rect x="830" y="55" width="350" height="310" fill="url(#board)"/>
+<circle cx="1005" cy="210" r="129" fill="#172f31" stroke="#a0dfc0" stroke-width="2"/>
+<path d="M948 289h119v-19H948zm12-30h95v-17h-11c8-20 12-36 10-52-3-25-15-43-36-53l-19-27-5 27-20 14-27 31 17 16 23-13 16 4c-3 16-18 35-34 54h-9z" fill="#f1d69b"/>
+<circle cx="989" cy="162" r="4" fill="#172f31"/>
+<g font-family="Verdana,Arial,sans-serif"><text x="100" y="135" fill="#a5d9bf" font-size="19" letter-spacing="5">WINDOWS  /  CHESS ANALYSIS STUDIO</text><text x="96" y="224" fill="#f9f6e8" font-size="82" font-weight="700">SYR CHESS AI</text><path d="M101 253h570" stroke="#578e79"/><text x="103" y="308" fill="#efcf90" font-size="24" letter-spacing="2">POSITION STUDY  ·  ENGINE DUELS</text></g>
+</svg>
